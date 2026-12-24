@@ -2,7 +2,7 @@
 
 **Dev & Artist** · IT student at **USTP Claveria** · Editor in Chief at *The South Trail*
 
-I build full-stack web apps, native desktop utilities, mobile tools, and applied AI systems — shaped by Swiss typographic structure and visual design.
+I build full-stack web apps, native desktop utilities, mobile tools, and applied AI systems
 
 [Portfolio](https://portfolio-romaues.vercel.app) · [LinkedIn](https://www.linkedin.com/in/lance-andre-fermo-45196b335) · [Email](mailto:fermolance@gmail.com)
 
