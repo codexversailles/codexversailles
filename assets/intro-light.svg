@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="164" viewBox="0 0 840 164" role="img" aria-label="Lance Andre Fermo — Dev and Artist: Full-Stack Web and Desktop Developer, Mobile and Applied AI Builder, Editor in Chief at The South Trail, Portrait Artist and Typographer">
+  <defs>
+    <clipPath id="name-clip">
+      <rect x="0" y="34" width="760" height="62"/>
+    </clipPath>
+    <clipPath id="role-clip">
+      <rect x="0" y="96" width="760" height="36"/>
+    </clipPath>
+    <style>
+      .bg { fill: #ffffff; }
+      .border { fill: none; stroke: #d0d7de; stroke-width: 1; }
+      .grid { stroke: #f0f2f5; stroke-width: 1; }
+      .eyebrow {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+        font-size: 10.5px;
+        font-weight: 600;
+        letter-spacing: 0.16em;
+        fill: #57606a;
+      }
+      .name {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+        font-size: 40px;
+        font-weight: 700;
+        letter-spacing: -0.03em;
+        fill: #111827;
+      }
+      .role {
+        font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace;
+        font-size: 15px;
+        font-weight: 500;
+        fill: #374151;
+      }
+      .role-accent { fill: #d71921; font-weight: 700; }
+      .meta {
+        font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace;
+        font-size: 10.5px;
+        fill: #6e7781;
+      }
+      .dot { fill: #d71921; }
+      .bar-track { fill: #e5e7eb; }
+      .bar-fill { fill: #d71921; transform-origin: 0 0; }
+
+      .dot-anim { animation: pulse 2.4s ease-in-out infinite; }
+      .name-anim { animation: revealName 0.7s cubic-bezier(0.22, 1, 0.36, 1) both; }
+      .bar-anim { animation: progress 12s linear infinite; }
+
+      .r1 { opacity: 0; animation: cycle 12s cubic-bezier(0.22, 1, 0.36, 1) 0s infinite; }
+      .r2 { opacity: 0; animation: cycle 12s cubic-bezier(0.22, 1, 0.36, 1) 3s infinite; }
+      .r3 { opacity: 0; animation: cycle 12s cubic-bezier(0.22, 1, 0.36, 1) 6s infinite; }
+      .r4 { opacity: 0; animation: cycle 12s cubic-bezier(0.22, 1, 0.36, 1) 9s infinite; }
+
+      @keyframes pulse {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.3; }
+      }
+      @keyframes revealName {
+        from { transform: translateY(28px); opacity: 0; }
+        to { transform: translateY(0); opacity: 1; }
+      }
+      @keyframes cycle {
+        0% { transform: translateY(24px); opacity: 0; }
+        5% { transform: translateY(0); opacity: 1; }
+        22% { transform: translateY(0); opacity: 1; }
+        26% { transform: translateY(-20px); opacity: 0; }
+        100% { transform: translateY(-20px); opacity: 0; }
+      }
+      @keyframes progress {
+        0% { transform: scaleX(0); }
+        100% { transform: scaleX(1); }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        .dot-anim, .name-anim, .bar-anim, .r2, .r3, .r4 { animation: none; }
+        .r1 { animation: none; opacity: 1; transform: none; }
+        .r2, .r3, .r4 { opacity: 0; }
+        .bar-fill { transform: scaleX(0.25); }
+      }
+    </style>
+  </defs>
+
+  <rect width="840" height="164" rx="8" class="bg"/>
+  <!-- Subtle Swiss reference grid -->
+  <line x1="210" y1="0" x2="210" y2="164" class="grid"/>
+  <line x1="420" y1="0" x2="420" y2="164" class="grid"/>
+  <line x1="630" y1="0" x2="630" y2="164" class="grid"/>
+  <rect x="0.5" y="0.5" width="839" height="163" rx="7.5" class="border"/>
+
+  <!-- Top eyebrow row -->
+  <circle cx="34" cy="27" r="3.5" class="dot dot-anim"/>
+  <text x="46" y="30.5" class="eyebrow">DEV &amp; ARTIST · USTP CLAVERIA</text>
+  <text x="808" y="30.5" text-anchor="end" class="meta">@codexversailles</text>
+
+  <!-- Main display name -->
+  <g clip-path="url(#name-clip)">
+    <text x="30" y="81" class="name name-anim">Lance Andre Fermo</text>
+  </g>
+
+  <!-- Cycling identity line -->
+  <g clip-path="url(#role-clip)">
+    <text x="32" y="121" class="role r1"><tspan class="role-accent">//</tspan> Full-Stack Web &amp; Desktop Developer</text>
+    <text x="32" y="121" class="role r2"><tspan class="role-accent">//</tspan> Mobile &amp; Applied AI Builder</text>
+    <text x="32" y="121" class="role r3"><tspan class="role-accent">//</tspan> Editor in Chief · The South Trail</text>
+    <text x="32" y="121" class="role r4"><tspan class="role-accent">//</tspan> Portrait Artist &amp; Typographer</text>
+  </g>
+
+  <!-- Bottom progress hairline -->
+  <rect x="30" y="144" width="780" height="2" rx="1" class="bar-track"/>
+  <rect x="30" y="144" width="780" height="2" rx="1" class="bar-fill bar-anim"/>
+</svg>
