@@ -18,9 +18,9 @@
 </p>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/about-v2-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/about-v2-light.svg" />
-  <img alt="Before the Screen: I am a student at USTP Claveria, a visual artist competing in competitions across the Philippines, and a student journalist. Away from the Keyboard: When I step away from code, I spend my time on art, music, films, photography, and poetry." src="./assets/about-v2-dark.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/about-v3-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/about-v3-light.svg" />
+  <img alt="Before the Screen: I am an IT student at USTP Claveria. I build web, desktop, and mobile apps alongside small AI tools. Outside of software, I compete in visual arts across the Philippines and lead The South Trail, our campus publication. Away from the Keyboard: When I close the editor, most of my time goes to art, music, films, photography, and poetry. I draw portraits in graphite and charcoal, paint in acrylic, and care as much about how a page reads as how a piece of code runs." src="./assets/about-v3-dark.svg" width="100%" />
 </picture>
 
 <picture>
