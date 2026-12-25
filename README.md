@@ -22,3 +22,9 @@
   <source media="(prefers-color-scheme: light)" srcset="./assets/stack-v8-light.svg" />
   <img alt="Tech I Use: TypeScript, Python, Rust, PHP, Java, React, Tauri, Flutter, Tailwind, MySQL, SQLite, Firebase, Figma." src="./assets/stack-v8-dark.svg" width="100%" />
 </picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/about-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/about-light.svg" />
+  <img alt="Before the Screen: Student at USTP Claveria, Visual Artist competing across the Philippines, Student Journalist. Away from the Keyboard: Art, Music, Films, Photography, Poetry." src="./assets/about-dark.svg" width="100%" />
+</picture>
