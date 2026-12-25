@@ -5,9 +5,9 @@
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/bio-v4-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/bio-v4-light.svg" />
-  <img alt="IT student at USTP Claveria. Code, charcoal, and type." src="./assets/bio-v4-dark.svg" width="440" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/bio-v5-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/bio-v5-light.svg" />
+  <img alt="IT student at USTP Claveria. Code, Art, and Journalism." src="./assets/bio-v5-dark.svg" width="440" />
 </picture>
 
 <p align="left">
