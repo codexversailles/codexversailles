@@ -20,8 +20,12 @@ IT student at **USTP Claveria** · [Portfolio](https://portfolio-romaues.vercel.
 
 Also: [Network Utility Tools](https://github.com/codexversailles/network-utility-tools) · [SAPMS](https://github.com/codexversailles/SAPMS) · [Cooking Space](https://github.com/codexversailles/Cooking-Space) · [Pillet Creek](https://github.com/tonic080204/Pillet_Creek)
 
-### Stack & practice
+### Stack
 
-**Languages:** TypeScript, JavaScript, Python, Rust, PHP, Dart, Java, HTML, CSS, SQL  
-**Tools:** React, Tauri v2, Flutter, CodeIgniter 4, Vite, Tailwind CSS, WebGL2, MySQL, SQLite, Firebase, Gemini API, Git  
-**Beyond code:** Editor in Chief at *The South Trail*, former VP of *Alampat Handurawan*. Graphite and charcoal portraiture, acrylic painting, and publication typography (4th Place, PASUC-NCAF 2026; Champion, MASTS 2025 & ARCU 2025/2026, Pencil Drawing).
+**Languages:** <kbd>TypeScript</kbd> <kbd>JavaScript</kbd> <kbd>Python</kbd> <kbd>Rust</kbd> <kbd>PHP</kbd> <kbd>Dart</kbd> <kbd>Java</kbd> <kbd>HTML</kbd> <kbd>CSS</kbd> <kbd>SQL</kbd>
+
+**Tools:** <kbd>React</kbd> <kbd>Tauri v2</kbd> <kbd>Flutter</kbd> <kbd>CodeIgniter 4</kbd> <kbd>Vite</kbd> <kbd>Tailwind CSS</kbd> <kbd>WebGL2</kbd> <kbd>MySQL</kbd> <kbd>SQLite</kbd> <kbd>Firebase</kbd> <kbd>Gemini API</kbd> <kbd>Figma</kbd> <kbd>Git</kbd>
+
+### Beyond code
+
+I also do art and design. 4th Place, PASUC-NCAF 2026 · Champion, MASTS 2025 & ARCU 2025/2026 (Pencil Drawing).
