@@ -1,17 +1,15 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-v4-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-v4-light.svg" />
-  <img alt="Lance Andre Fermo — Dev and Artist" src="./assets/hero-v4-dark.svg" width="520" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-v5-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-v5-light.svg" />
+  <img alt="Lance Andre Fermo — Dev and Artist" src="./assets/hero-v5-dark.svg" width="760" />
 </picture>
-
-<br />
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/bio-v4-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/bio-v4-light.svg" />
-  <img alt="IT student at USTP Claveria. Code, charcoal, and type." src="./assets/bio-v4-dark.svg" width="520" />
+  <img alt="IT student at USTP Claveria. Code, charcoal, and type." src="./assets/bio-v4-dark.svg" width="760" />
 </picture>
 
 <p align="center">
@@ -20,12 +18,10 @@
   <a href="mailto:fermolance@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-v3-email-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/btn-v3-email-light.svg" /><img alt="Email" src="./assets/btn-v3-email-dark.svg" height="43" /></picture></a>
 </p>
 
-<br />
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-v5-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/stack-v5-light.svg" />
-  <img alt="Stack. Languages: TypeScript, JavaScript, Python, Rust, PHP, Dart, Java, HTML5, CSS3, SQL. Frameworks and tools: React, Tauri, Flutter, CodeIgniter, Vite, Tailwind, WebGL2, MySQL, SQLite, Firebase, Gemini, Figma, Git." src="./assets/stack-v5-dark.svg" width="520" />
+  <img alt="Stack. Languages: TypeScript, JavaScript, Python, Rust, PHP, Dart, Java, HTML5, CSS3, SQL. Frameworks and tools: React, Tauri, Flutter, CodeIgniter, Vite, Tailwind, WebGL2, MySQL, SQLite, Firebase, Gemini, Figma, Git." src="./assets/stack-v5-dark.svg" width="760" />
 </picture>
 
 </div>
