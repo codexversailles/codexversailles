@@ -1,18 +1,14 @@
-<div align="center">
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-v5-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/hero-v5-light.svg" />
-  <img alt="Lance Andre Fermo" src="./assets/hero-v5-dark.svg" width="380" />
+  <img alt="Lance Andre Fermo" src="./assets/hero-v5-dark.svg" width="440" />
 </picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/bio-v4-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/bio-v4-light.svg" />
-  <img alt="IT student at USTP Claveria. Code, charcoal, and type." src="./assets/bio-v4-dark.svg" width="380" />
+  <img alt="IT student at USTP Claveria. Code, charcoal, and type." src="./assets/bio-v4-dark.svg" width="440" />
 </picture>
-
-</div>
 
 <p align="left">
   <a href="https://portfolio-romaues.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-v3-portfolio-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/btn-v3-portfolio-light.svg" /><img alt="Portfolio" src="./assets/btn-v3-portfolio-dark.svg" height="38" /></picture></a>&nbsp;
