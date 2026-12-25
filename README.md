@@ -1,13 +1,13 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
-  <img alt="Lance Andre Fermo, Dev and Artist" src="./assets/hero-dark.svg" width="760" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-v2-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-v2-light.svg" />
+  <img alt="Lance Andre Fermo, Dev and Artist" src="./assets/hero-v2-dark.svg" width="500" />
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/bio-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/bio-light.svg" />
-  <img alt="IT student at USTP Claveria" src="./assets/bio-dark.svg" width="760" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/bio-v2-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/bio-v2-light.svg" />
+  <img alt="IT student at USTP Claveria" src="./assets/bio-v2-dark.svg" width="500" />
 </picture>
 
 <p>
@@ -19,7 +19,7 @@
 <br />
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-v2-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/stack-v2-light.svg" />
-  <img alt="Stack. Languages: TypeScript, JavaScript, Python, Rust, PHP, Dart, Java, HTML5, CSS3, SQL. Frameworks and tools: React, Tauri v2, Flutter, CodeIgniter 4, Vite, Tailwind CSS, WebGL2, MySQL, SQLite, Firebase, Gemini API, Figma, Git." src="./assets/stack-v2-dark.svg" width="760" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-v3-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/stack-v3-light.svg" />
+  <img alt="Stack. Languages: TypeScript, JavaScript, Python, Rust, PHP, Dart, Java, HTML5, CSS3, SQL. Frameworks and tools: React, Tauri v2, Flutter, CodeIgniter 4, Vite, Tailwind CSS, WebGL2, MySQL, SQLite, Firebase, Gemini API, Figma, Git." src="./assets/stack-v3-dark.svg" width="500" />
 </picture>
