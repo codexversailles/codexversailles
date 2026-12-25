@@ -19,7 +19,7 @@
 </p>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-v7-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/stack-v7-light.svg" />
-  <img alt="Tech I Use: TypeScript, JavaScript, Python, Rust, PHP, Dart, Java, HTML5, CSS3, SQL, React, Tauri, Flutter, CodeIgniter, Vite, Tailwind, WebGL2, MySQL, SQLite, Firebase, Gemini, Figma, Git." src="./assets/stack-v7-dark.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-v8-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/stack-v8-light.svg" />
+  <img alt="Tech I Use: TypeScript, Python, Rust, PHP, Java, React, Tauri, Flutter, Tailwind, MySQL, SQLite, Firebase, Figma." src="./assets/stack-v8-dark.svg" width="100%" />
 </picture>
