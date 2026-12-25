@@ -1,7 +1,7 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/intro-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/intro-light.svg" />
-  <img alt="Lance Andre Fermo, Dev and Artist" src="./assets/intro-dark.svg" width="520" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg" />
+  <img alt="Lance Andre Fermo, Dev and Artist" src="./assets/header-dark.svg" width="520" />
 </picture>
 
 IT student at **USTP Claveria** · [Portfolio](https://portfolio-romaues.vercel.app) · [LinkedIn](https://www.linkedin.com/in/lance-andre-fermo-45196b335) · [Email](mailto:fermolance@gmail.com)
