@@ -18,13 +18,13 @@
 </p>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/about-v5-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/about-v5-light.svg" />
-  <img alt="Before the Screen: I am an IT student at USTP Claveria. I build web, desktop, and mobile apps alongside small AI tools. Outside of software, I compete in visual arts across the Philippines and lead The South Trail, our campus publication. Away from the Keyboard: When I am offline, most of my time goes to art, music, films, photography, and poetry. I do art and care as much about how a page reads as how a piece of code runs." src="./assets/about-v5-dark.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/about-v6-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/about-v6-light.svg" />
+  <img alt="Before the Screen: I am an IT student at USTP Claveria. I build web, desktop, and mobile apps alongside small AI tools. Outside of software, I compete in visual arts across the Philippines and lead The South Trail, our campus publication. Away from the Keyboard: When I am offline, most of my time goes to art, music, films, photography, and poetry. I do art and care as much about how a page reads as how a piece of code runs." src="./assets/about-v6-dark.svg" width="100%" />
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-v8-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/stack-v8-light.svg" />
-  <img alt="Tech I Use: TypeScript, Python, Rust, PHP, Java, React, Tauri, Flutter, Tailwind, MySQL, SQLite, Firebase, Figma." src="./assets/stack-v8-dark.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-v9-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/stack-v9-light.svg" />
+  <img alt="Tech I Use: TypeScript, Python, Rust, PHP, Java, React, Tauri, Flutter, Tailwind, MySQL, SQLite, Firebase, Figma." src="./assets/stack-v9-dark.svg" width="100%" />
 </picture>
