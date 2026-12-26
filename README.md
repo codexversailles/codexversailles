@@ -11,10 +11,10 @@
 </picture>
 
 <p>
-  <a href="https://portfolio-romaues.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-v3-portfolio-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/btn-v3-portfolio-light.svg" /><img alt="Portfolio" src="./assets/btn-v3-portfolio-dark.svg" height="32" /></picture></a>&nbsp;
-  <a href="https://www.linkedin.com/in/lance-andre-fermo-45196b335"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-v3-linkedin-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/btn-v3-linkedin-light.svg" /><img alt="LinkedIn" src="./assets/btn-v3-linkedin-dark.svg" height="32" /></picture></a>&nbsp;
-  <a href="https://www.instagram.com/lancefermo"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-v3-instagram-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/btn-v3-instagram-light.svg" /><img alt="Instagram" src="./assets/btn-v3-instagram-dark.svg" height="32" /></picture></a>&nbsp;
-  <a href="https://www.facebook.com/codexversailles"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-v3-facebook-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/btn-v3-facebook-light.svg" /><img alt="Facebook" src="./assets/btn-v3-facebook-dark.svg" height="32" /></picture></a>
+  <a href="https://portfolio-romaues.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Live-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/lance-andre-fermo-45196b335"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.instagram.com/lancefermo"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+  <a href="https://www.facebook.com/codexversailles"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" /></a>
 </p>
 
 ### Before the Screen
@@ -28,17 +28,17 @@ When I am offline, most of my time goes to art, music, films, photography, and p
 ### Tech I Use
 
 <p>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tech-typescript-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/tech-typescript-light.svg" /><img alt="TypeScript" src="./assets/tech-typescript-dark.svg" height="30" /></picture>&nbsp;
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tech-python-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/tech-python-light.svg" /><img alt="Python" src="./assets/tech-python-dark.svg" height="30" /></picture>&nbsp;
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tech-rust-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/tech-rust-light.svg" /><img alt="Rust" src="./assets/tech-rust-dark.svg" height="30" /></picture>&nbsp;
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tech-php-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/tech-php-light.svg" /><img alt="PHP" src="./assets/tech-php-dark.svg" height="30" /></picture>&nbsp;
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tech-java-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/tech-java-light.svg" /><img alt="Java" src="./assets/tech-java-dark.svg" height="30" /></picture>&nbsp;
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tech-react-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/tech-react-light.svg" /><img alt="React" src="./assets/tech-react-dark.svg" height="30" /></picture>&nbsp;
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tech-tauri-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/tech-tauri-light.svg" /><img alt="Tauri" src="./assets/tech-tauri-dark.svg" height="30" /></picture>&nbsp;
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tech-flutter-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/tech-flutter-light.svg" /><img alt="Flutter" src="./assets/tech-flutter-dark.svg" height="30" /></picture>&nbsp;
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tech-tailwind-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/tech-tailwind-light.svg" /><img alt="Tailwind" src="./assets/tech-tailwind-dark.svg" height="30" /></picture>&nbsp;
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tech-mysql-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/tech-mysql-light.svg" /><img alt="MySQL" src="./assets/tech-mysql-dark.svg" height="30" /></picture>&nbsp;
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tech-sqlite-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/tech-sqlite-light.svg" /><img alt="SQLite" src="./assets/tech-sqlite-dark.svg" height="30" /></picture>&nbsp;
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tech-firebase-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/tech-firebase-light.svg" /><img alt="Firebase" src="./assets/tech-firebase-dark.svg" height="30" /></picture>&nbsp;
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tech-figma-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/tech-figma-light.svg" /><img alt="Figma" src="./assets/tech-figma-dark.svg" height="30" /></picture>
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Rust" />
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
+  <img src="https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React" />
+  <img src="https://img.shields.io/badge/Tauri-FFC131?style=for-the-badge&logo=tauri&logoColor=black" alt="Tauri" />
+  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter" />
+  <img src="https://img.shields.io/badge/Tailwind-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite" />
+  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" alt="Firebase" />
+  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma" />
 </p>
