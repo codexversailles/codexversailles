@@ -19,7 +19,7 @@
 
 ### Before the Screen
 
-I am an IT student at USTP Claveria. I build web, desktop, and mobile apps alongside small AI tools. Outside of software, I compete in visual arts across the Philippines and lead *The South Trail*, our campus publication.
+I am an IT student at USTP Claveria. I build web, desktop, and mobile apps alongside small AI tools. Outside of software, I compete in visual arts across the Philippines and lead *The South Trail*, our campus publication
 
 ### Away from the Keyboard
 
