@@ -28,7 +28,7 @@ When I am offline, most of my time goes to art, music, films, photography, and p
 ### Tech I Use
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,py,rust,php,java,react,tauri,flutter,tailwind,mysql,sqlite,firebase,figma&theme=dark&perline=7" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts,py,rust,php,java,react,tauri,flutter,tailwind,mysql,sqlite,firebase,figma&theme=light&perline=7" />
-  <img alt="TypeScript, Python, Rust, PHP, Java, React, Tauri, Flutter, Tailwind, MySQL, SQLite, Firebase, Figma" src="https://skillicons.dev/icons?i=ts,py,rust,php,java,react,tauri,flutter,tailwind,mysql,sqlite,firebase,figma&theme=dark&perline=7" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Cpy%2Crust%2Cphp%2Cjava%2Creact%2Ctauri%2Cflutter%2Ctailwind%2Cmysql%2Csqlite%2Cfirebase%2Cfigma&theme=dark&perline=7" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts%2Cpy%2Crust%2Cphp%2Cjava%2Creact%2Ctauri%2Cflutter%2Ctailwind%2Cmysql%2Csqlite%2Cfirebase%2Cfigma&theme=light&perline=7" />
+  <img alt="TypeScript, Python, Rust, PHP, Java, React, Tauri, Flutter, Tailwind, MySQL, SQLite, Firebase, Figma" src="https://skillicons.dev/icons?i=ts%2Cpy%2Crust%2Cphp%2Cjava%2Creact%2Ctauri%2Cflutter%2Ctailwind%2Cmysql%2Csqlite%2Cfirebase%2Cfigma&theme=dark&perline=7" />
 </picture>
