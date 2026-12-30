@@ -1,0 +1,129 @@
+{
+  "fetchedAt": "2026-12-30T14:44:35.191Z",
+  "profile": {
+    "username": "codexversailles",
+    "name": "Lance Andre G. Fermo",
+    "bio": "IT student at USTP Claveria. I build web, desktop, and mobile apps, make AI tools, an Artist, and a student journalist at The South Trail.",
+    "website": "https://portfolio-romaues.vercel.app/",
+    "websiteLabel": "portfolio-romaues.vercel.app",
+    "eyebrow": "@codexversailles · USTP Claveria"
+  },
+  "repos": {
+    "dispose-studio": {
+      "name": "dispose-studio",
+      "fullName": "codexversailles/dispose-studio",
+      "description": "Social Photo Dump Studio - Viral 7x5 Monthly Calendar Dump & Editorial Collage Creator in React 19 + TypeScript + Vite",
+      "homepage": "https://dispose-studio.vercel.app",
+      "url": "https://github.com/codexversailles/dispose-studio",
+      "language": "JavaScript",
+      "languages": [
+        "JavaScript",
+        "TypeScript",
+        "HTML",
+        "CSS",
+        "Vue"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2026-11-19T02:30:54Z"
+    },
+    "mcp-sandboxed-file-janitor": {
+      "name": "mcp-sandboxed-file-janitor",
+      "fullName": "codexversailles/mcp-sandboxed-file-janitor",
+      "description": "Zero-pretrained-weights local file janitor composing Stages 1-5 with a 3-tier Read/Plan/Execute firewall, Windows NTFS guards, SQLite Undo Journal, MCP v2 server, and 16-attack red-team suite.",
+      "homepage": null,
+      "url": "https://github.com/codexversailles/mcp-sandboxed-file-janitor",
+      "language": "Python",
+      "languages": [
+        "Python"
+      ],
+      "stars": 1,
+      "forks": 0,
+      "pushedAt": "2026-12-30T07:17:36Z"
+    },
+    "scratch-hybrid-file-search": {
+      "name": "scratch-hybrid-file-search",
+      "fullName": "codexversailles/scratch-hybrid-file-search",
+      "description": "Zero-pretrained-weights local hybrid search (BM25S + SQLite FTS5 + SVD/LSA + from-scratch InfoNCE Bi-Encoder + sqlite-vec RRF) for a standalone Rust desktop app",
+      "homepage": null,
+      "url": "https://github.com/codexversailles/scratch-hybrid-file-search",
+      "language": "Python",
+      "languages": [
+        "Python"
+      ],
+      "stars": 4,
+      "forks": 1,
+      "pushedAt": "2026-12-29T15:29:06Z"
+    },
+    "doc-context-tax-debugger": {
+      "name": "doc-context-tax-debugger",
+      "fullName": "codexversailles/doc-context-tax-debugger",
+      "description": "From-scratch pure-Python byte-level BPE & Filewell sanitizer workbench quantifying PDF/OCR/email context window token waste (sister project to bpe-fertility-debugger).",
+      "homepage": null,
+      "url": "https://github.com/codexversailles/doc-context-tax-debugger",
+      "language": "Python",
+      "languages": [
+        "Python"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2026-12-29T11:32:23Z"
+    },
+    "file-dedup-minhash-lab": {
+      "name": "file-dedup-minhash-lab",
+      "fullName": "codexversailles/file-dedup-minhash-lab",
+      "description": "Zero-LLM file and text deduplication lab (pure-Python MinHash/LSH, Union-Find, datasketch 2.1.0 LSH Ensemble, template-sibling guard) evaluated on JimmyParker-Verycore/near-duplicate-text-benchmark.",
+      "homepage": null,
+      "url": "https://github.com/codexversailles/file-dedup-minhash-lab",
+      "language": "Jupyter Notebook",
+      "languages": [
+        "Jupyter Notebook"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2026-12-29T11:32:22Z"
+    },
+    "MyIsland": {
+      "name": "MyIsland",
+      "fullName": "codexversailles/MyIsland",
+      "description": "MyIsland: Native Windows Dynamic Island overlay with Tauri, Rust, React, Media/Mixer, Gmail, Calendar, and Antigravity integration",
+      "homepage": null,
+      "url": "https://github.com/codexversailles/MyIsland",
+      "language": "TypeScript",
+      "languages": [
+        "TypeScript"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2026-12-03T15:30:49Z"
+    },
+    "get_that_latin": {
+      "name": "get_that_latin",
+      "fullName": "codexversailles/get_that_latin",
+      "description": "100% client-side GWA forecaster, custom curriculum builder, and Latin Honors simulator for USTP students",
+      "homepage": "https://get-that-latin.vercel.app",
+      "url": "https://github.com/codexversailles/get_that_latin",
+      "language": "TypeScript",
+      "languages": [
+        "TypeScript"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2026-12-01T20:28:47Z"
+    },
+    "tiny-doc-router-scratch": {
+      "name": "tiny-doc-router-scratch",
+      "fullName": "codexversailles/tiny-doc-router-scratch",
+      "description": "Zero-pretrained-weights local document router (Word+Char TF-IDF + scratch 4-layer layout Encoder + deterministic regex ISO dates + calibrated review gating) for a standalone Rust desktop app",
+      "homepage": null,
+      "url": "https://github.com/codexversailles/tiny-doc-router-scratch",
+      "language": "Python",
+      "languages": [
+        "Python"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2026-12-29T11:32:22Z"
+    }
+  }
+}
