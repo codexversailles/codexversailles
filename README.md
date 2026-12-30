@@ -1,122 +1,34 @@
-<p>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
-    <img alt="Lance Andre G. Fermo" src="./assets/hero-dark.svg" width="100%" />
-  </picture>
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-v5-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-v5-light.svg" />
+  <img alt="Lance Andre Fermo" src="./assets/hero-v5-dark.svg" width="440" />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/bio-v5-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/bio-v5-light.svg" />
+  <img alt="IT student at USTP Claveria. Code, Art, and Journalism." src="./assets/bio-v5-dark.svg" width="440" />
+</picture>
 
 <p>
-  <a href="https://portfolio-romaues.vercel.app/">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/website-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/website-light.svg" />
-      <img alt="portfolio-romaues.vercel.app" src="./assets/website-dark.svg" />
-    </picture>
-  </a>
+  <a href="https://portfolio-romaues.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Live-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/lance-andre-fermo-45196b335"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.instagram.com/lancefermo"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+  <a href="https://www.facebook.com/codexversailles"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" /></a>
 </p>
 
-<h3>Projects</h3>
+### Before the Screen
 
-<p>
-  <a href="https://dispose-studio.vercel.app">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/featured-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/featured-light.svg" />
-      <img alt="dispose-studio" src="./assets/featured-dark.svg" width="100%" />
-    </picture>
-  </a>
-</p>
+I am an IT student at USTP Claveria. I build web, desktop, and mobile apps alongside small AI tools. Outside of software, I compete in visual arts across the Philippines and lead *The South Trail*, our campus publication.
 
-<p align="center">
-  <a href="https://github.com/codexversailles/mcp-sandboxed-file-janitor">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-1-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/card-1-light.svg" />
-      <img alt="mcp-sandboxed-file-janitor" src="./assets/card-1-dark.svg" width="49%" />
-    </picture>
-  </a>&nbsp;
-  <a href="https://github.com/codexversailles/scratch-hybrid-file-search">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-2-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/card-2-light.svg" />
-      <img alt="scratch-hybrid-file-search" src="./assets/card-2-dark.svg" width="49%" />
-    </picture>
-  </a>
-</p>
+### Away from the Keyboard
 
-<p align="center">
-  <a href="https://github.com/codexversailles/doc-context-tax-debugger">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-3-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/card-3-light.svg" />
-      <img alt="doc-context-tax-debugger" src="./assets/card-3-dark.svg" width="49%" />
-    </picture>
-  </a>&nbsp;
-  <a href="https://github.com/codexversailles/file-dedup-minhash-lab">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-4-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/card-4-light.svg" />
-      <img alt="file-dedup-minhash-lab" src="./assets/card-4-dark.svg" width="49%" />
-    </picture>
-  </a>
-</p>
+When I am offline, most of my time goes to art, music, films, photography, and poetry. I do art and care as much about how a page reads as how a piece of code runs.
 
-<h3>More projects</h3>
+### Tech I Use
 
-<a href="https://github.com/codexversailles/MyIsland">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/more-1-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/more-1-light.svg" />
-    <img alt="codexversailles/MyIsland" src="./assets/more-1-dark.svg" width="100%" />
-  </picture>
-</a>
-
-<a href="https://github.com/codexversailles/get_that_latin">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/more-2-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/more-2-light.svg" />
-    <img alt="codexversailles/get_that_latin" src="./assets/more-2-dark.svg" width="100%" />
-  </picture>
-</a>
-
-<a href="https://github.com/codexversailles/tiny-doc-router-scratch">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/more-3-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/more-3-light.svg" />
-    <img alt="codexversailles/tiny-doc-router-scratch" src="./assets/more-3-dark.svg" width="100%" />
-  </picture>
-</a>
-
-<br />
-
-<p align="center">
-  <a href="https://github.com/codexversailles">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/social-github-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/social-github-light.svg" />
-      <img alt="GitHub" src="./assets/social-github-dark.svg" width="148" />
-    </picture>
-  </a>&nbsp;
-  <a href="https://www.linkedin.com/in/lance-andre-fermo-45196b335/">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/social-linkedin-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/social-linkedin-light.svg" />
-      <img alt="LinkedIn" src="./assets/social-linkedin-dark.svg" width="148" />
-    </picture>
-  </a>&nbsp;
-  <a href="https://www.instagram.com/lancefermo/">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/social-instagram-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/social-instagram-light.svg" />
-      <img alt="Instagram" src="./assets/social-instagram-dark.svg" width="148" />
-    </picture>
-  </a>&nbsp;
-  <a href="https://www.facebook.com/codexversailles/">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/social-facebook-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/social-facebook-light.svg" />
-      <img alt="Facebook" src="./assets/social-facebook-dark.svg" width="148" />
-    </picture>
-  </a>
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Cpy%2Crust%2Cphp%2Cjava%2Creact%2Ctauri%2Cflutter%2Ctailwind%2Cmysql%2Csqlite%2Cfirebase%2Cfigma&theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts%2Cpy%2Crust%2Cphp%2Cjava%2Creact%2Ctauri%2Cflutter%2Ctailwind%2Cmysql%2Csqlite%2Cfirebase%2Cfigma&theme=light" />
+  <img alt="TypeScript, Python, Rust, PHP, Java, React, Tauri, Flutter, Tailwind, MySQL, SQLite, Firebase, Figma" src="https://skillicons.dev/icons?i=ts%2Cpy%2Crust%2Cphp%2Cjava%2Creact%2Ctauri%2Cflutter%2Ctailwind%2Cmysql%2Csqlite%2Cfirebase%2Cfigma&theme=dark" />
+</picture>
