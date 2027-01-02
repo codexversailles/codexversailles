@@ -27,8 +27,20 @@ When I am offline, most of my time goes to art, music, films, photography, and p
 
 ### Tech I Use
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Cpy%2Crust%2Cphp%2Cjava%2Creact%2Ctauri%2Cflutter%2Ctailwind%2Cmysql%2Csqlite%2Cfirebase%2Cfigma&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts%2Cpy%2Crust%2Cphp%2Cjava%2Creact%2Ctauri%2Cflutter%2Ctailwind%2Cmysql%2Csqlite%2Cfirebase%2Cfigma&theme=light" />
-  <img alt="TypeScript, Python, Rust, PHP, Java, React, Tauri, Flutter, Tailwind, MySQL, SQLite, Firebase, Figma" src="https://skillicons.dev/icons?i=ts%2Cpy%2Crust%2Cphp%2Cjava%2Creact%2Ctauri%2Cflutter%2Ctailwind%2Cmysql%2Csqlite%2Cfirebase%2Cfigma&theme=dark" />
-</picture>
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Cpy%2Crust%2Cc&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts%2Cpy%2Crust%2Cc&theme=light" />
+    <img alt="TypeScript, Python, Rust, C" src="https://skillicons.dev/icons?i=ts%2Cpy%2Crust%2Cc&theme=dark" height="48" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/blood-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/blood-light.svg" />
+    <img alt="Blood" src="./assets/blood-dark.svg" width="48" height="48" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=php%2Cjava%2Creact%2Ctauri%2Cflutter%2Ctailwind%2Cmysql%2Csqlite%2Cfirebase%2Cfigma&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=php%2Cjava%2Creact%2Ctauri%2Cflutter%2Ctailwind%2Cmysql%2Csqlite%2Cfirebase%2Cfigma&theme=light" />
+    <img alt="PHP, Java, React, Tauri, Flutter, Tailwind, MySQL, SQLite, Firebase, Figma" src="https://skillicons.dev/icons?i=php%2Cjava%2Creact%2Ctauri%2Cflutter%2Ctailwind%2Cmysql%2Csqlite%2Cfirebase%2Cfigma&theme=dark" height="48" />
+  </picture>
+</p>
